@@ -1,5 +1,6 @@
 <?php
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 /*
@@ -14,7 +15,7 @@ use Tests\TestCase;
 */
 
 pest()->extend(TestCase::class)
-    ->use(Illuminate\Foundation\Testing\RefreshDatabase::class)
+    ->use(RefreshDatabase::class)
     ->in('Feature');
 
 /*
@@ -33,7 +34,7 @@ expect()->extend('toBeOne', function () {
 });
 
 /*
-|--------------------------------------------------------------------------
+ |--------------------------------------------------------------------------
 | Functions
 |--------------------------------------------------------------------------
 |
@@ -41,9 +42,4 @@ expect()->extend('toBeOne', function () {
 | project that you don't want to repeat in every file. Here you can also expose helpers as
 | global functions to help you to reduce the number of lines of code in your test files.
 |
-*/
-
-function something()
-{
-    // ..
-}
+ */
